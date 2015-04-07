@@ -1,1 +1,1 @@
-Welcome to the bestnid proyect wiki!
+Bienvenidos a la Wiki del proyecto Bestnid del Grupo de desarrolladores MAS.
