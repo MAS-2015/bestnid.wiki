@@ -1,0 +1,1 @@
+En esta seccion se detallaran los resultados de cada reunion del grupo de trabajo
