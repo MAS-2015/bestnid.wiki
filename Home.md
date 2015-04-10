@@ -1,6 +1,4 @@
-![](https://avatars2.githubusercontent.com/u/11638908?v=3&s=200)
-
-# Bienvenidos a la Wiki del proyecto Bestnid del Grupo de desarrolladores MAS.
+![](https://avatars2.githubusercontent.com/u/11638908?v=3&s=200) **Bienvenidos a la Wiki del proyecto Bestnid del Grupo de desarrolladores MAS.**
 
 
 ### Indice
