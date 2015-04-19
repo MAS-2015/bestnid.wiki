@@ -1,3 +1,4 @@
 _En esta seccion se detallaran los resultados de cada reunion del grupo de trabajo_
 
 * **7 de abril de 2015:** En el día de la fecha, nos reunimos con el equipo de trabajo, definimos las entidadades y luego elaboramos el diagrama entidad-relacion del sistema.
+* **14 de abril de 2015:** Se definieron una lista de procesos que el sistema debe ser capaz de hacer
