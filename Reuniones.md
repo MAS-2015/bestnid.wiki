@@ -2,4 +2,5 @@ _En esta seccion se detallaran los resultados de cada reunion del grupo de traba
 
 * **7 de abril de 2015:** En el día de la fecha, nos reunimos con el equipo de trabajo, definimos las entidadades y luego elaboramos el diagrama entidad-relacion del sistema.
 * **14 de abril de 2015:** Se definieron una lista de procesos que el sistema debe ser capaz de hacer
-* **23 de abril de 2015:** Se realizo la planificacion del proyecto 
+* **23 de abril de 2015:** Se comenzo la planificacion del proyecto 
+* **27 de abril de 2015:** Se continuo con la planificacion del proyecto 
