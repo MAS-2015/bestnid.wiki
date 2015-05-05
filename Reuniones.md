@@ -4,3 +4,4 @@ _En esta seccion se detallaran los resultados de cada reunion del grupo de traba
 * **14 de abril de 2015:** Se definieron una lista de procesos que el sistema debe ser capaz de hacer
 * **23 de abril de 2015:** Se comenzo la planificacion del proyecto 
 * **27 de abril de 2015:** Se continuo con la planificacion del proyecto 
+* **30 de abril de 2015:** Se completo la planificacion del proyecto via skype
