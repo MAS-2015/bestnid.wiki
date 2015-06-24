@@ -10,4 +10,12 @@ _En esta seccion se detallaran los resultados de cada reunion del grupo de traba
 * **18 de mayo de 2015:** se planifico el primer sprint
 * **25 de mayo de 2015:** se continuo con la implementación del primer sprint
 * **2 de junio  2015 :** se completaron aspectos faltantes para la primer demo
+* **6 de junio  2015 :** Presentamos los avances en la primer demo
+* **8 de junio  2015 :** Se comenzo a planificar la segunda demo
+* **12 de junio  2015 :** Se puntuaron las historias de usuario 
+* **16 de junio  2015 :** Reunion con el cliente se disctuieron aspectos de restricciones al momento de las bajas
+* **17 de junio  2015 :** Se comenzo a codificar las historias de usuario
+* **23 de junio  2015 :** Reunion con el cliente se  discutieron aspectos relacionados con las estadisticas que puede visualizar el administrador del sitio.
+
+
 
