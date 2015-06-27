@@ -22,6 +22,7 @@ _En esta seccion se detallaran los resultados de cada reunion del grupo de traba
 * **16 de junio  2015 :** Reunion con el cliente se disctuieron aspectos de restricciones al momento de las bajas
 * **17 de junio  2015 :** Se comenzo a codificar las historias de usuario
 * **23 de junio  2015 :** Reunion con el cliente se  discutieron aspectos relacionados con las estadisticas que puede visualizar el administrador del sitio.
-
+* **25 de junio  2015 :** Se definieron algunas pautas con el diseño
+* **26 de junio  2015 :** Se termino de cerrar el proyecto incluyendo el debug
 
 
